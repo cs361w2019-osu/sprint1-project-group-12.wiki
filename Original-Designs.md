@@ -1,7 +1,7 @@
 **Michael's Designs**
 
 Michael's 1st design:
-![](https://imgur.com/Lrewhj1)
+![](https://i.imgur.com/6t1KMto.jpg)
 
 Michael's 2nd design:
 ![](https://imgur.com/gPHSqEG)
