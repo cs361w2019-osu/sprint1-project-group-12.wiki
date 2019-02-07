@@ -33,3 +33,11 @@ Zunyue's 2nd design:
 Zunyue's 3rd design:
 ![](https://i.imgur.com/6t1KMto.jpg)
 
+David's 1st design:
+![](https://i.imgur.com/uz0oVNt.jpg)
+
+David's 2nd design:
+![](https://i.imgur.com/Nr0gp0J.jpg)
+
+David's 3rd design:
+![](https://i.imgur.com/JqbsuLr.jpg)
