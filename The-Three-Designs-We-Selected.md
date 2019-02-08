@@ -1,6 +1,6 @@
 **These are the three designs we chose to use for our final designs.**
 
-We chose David’s Second design because we liked the idea of pop-up alert of activity that is happening in the game. 
+We chose David’s first design because we liked the idea of pop-up alert two show activity that is currently happening in the game. 
 ![](https://i.imgur.com/Nr0gp0J.jpg)
 
 We then chose Michael’s first and second designs. Both designs had the boards split horizontally with a number and letter grid that we liked.
