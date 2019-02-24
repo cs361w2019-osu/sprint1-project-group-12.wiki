@@ -1,3 +1,4 @@
+**User Story #1**
 As a user I want the ship to have a captains quarters so that I can hit it twice to sink a ship.
 
 Each ship will have a captains quarters that will allow for the user to know when they hit it and give them the chance to hit it again next turn which will result in the ship getting sunk. However, in the case of the minesweeper, the ship will be automatically sunk when the ship is hit in the captain's quarters. 
@@ -27,6 +28,12 @@ This test will be for the Battleship.
 | Click on Battleships captains quarters  | Marks it orange to signify it has been hit once.  |  Y |
 | Click on Battleships captains quarters again.  | Sinks ship turning all squares red. | Y  |
 | Click on Battleships square that isn't the captains quarters.  | Turns square yellow and doesn't sink ship as long as some squares are still not hit.  |  Y |
+
+
+***
+
+
+**User Story #1**
 
 As a user, I want to be able to use a sonar pulse so that I can have an easier way to find the enemies ships. 
 
