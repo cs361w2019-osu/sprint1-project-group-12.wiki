@@ -30,3 +30,31 @@ Tests that show when the battleship feature is working:
 | Clicks to place submarine underneath another placed ship | Places ship  | Y  |
 | Tries to place submarine dangling off the edge of the grid| Returns error and doesn't allow submarine to be placed | Y |
 | Tries to place ship so that it overlaps submarine | Places ship  | Y  |
+
+**User Story #3**
+
+As a user, I want to be able to click a help button to prompt me with instructions on how the game works. 
+
+A player will be able to hit a help button which will display how the game works. These instructions will be useful for explaining the way the game was made to work. 
+
+Tests that show when the battleship feature is working:
+
+|**Input:**   |**Output:**   |  **Did it meet the expected result(Y/N)** |
+|---|---|---|
+| Clicks on X to close help prompt  | Closes prompt  | Y  |
+| Clicks on help button | Opens up prompt  | Y  |
+
+**User Story #4**
+
+As a user, I want to be able to hit a ships that are underwater(submarines) as well as the ships on the surface by using a new weapon.
+
+A player will be able to use a new weapon called the laser. This weapon will automatically be switched to once the player has sunk an enemy ship. This laser will allow the player to hit submarines. This laser will also allow users to hit ships that are above submarines and the submarine located on the same square at the same time.
+
+Tests that show when the battleship feature is working:
+
+|**Input:**   |**Output:**   |  **Did it meet the expected result(Y/N)** |
+|---|---|---|
+| Attacks square with only submarine with laser  | Hits submarine  | Y  |
+| Attacks square with only a submarine with bomb | Misses  | Y  |
+| Attacks square with a submarine and another ship on top of it with laser| Hits both submarine and the ship | Y |
+| Attacks square with a submarine and another ship on top of it with bomb | Hits only ship on top  | Y  |
